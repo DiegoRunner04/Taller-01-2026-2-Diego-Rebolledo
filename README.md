@@ -6,7 +6,7 @@ Integrante: Diego Alonso Rebolledo Arancibia
 Usuario Github: DiegoRunner04
 
 El proyecto consta de 1 solo archivo dentro de un paquete llamado Package1 en la carpte src, los txt deben estar
-en el directorio del proyecto de poo
+en el directorio del proyecto de poo para que funcione correctamente.
 
 Instrucciones de ejecucion:
 Para ejecutar debe iniciar el App.java que se encuentra en dentro del Package1. al iniciar le dara 3 opciones, las cuales la primera
